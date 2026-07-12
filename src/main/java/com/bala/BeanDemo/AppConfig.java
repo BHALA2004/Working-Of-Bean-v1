@@ -11,4 +11,15 @@ public class AppConfig {
         System.out.println("Bean Create For Student");
         return new Student();
     }
+
+    @Bean
+    public CustomBeanFactoryPostProcessor customBeanFactoryPostProcessor(){
+        return new CustomBeanFactoryPostProcessor();
+    }
+
+    @Bean
+    public CustomBeanPostProcessor customBeanPostProcessor(){
+        return new CustomBeanPostProcessor();
+    }
+
 }

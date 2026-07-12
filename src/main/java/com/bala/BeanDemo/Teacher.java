@@ -24,6 +24,10 @@ public class Teacher implements InitializingBean, DisposableBean {
         System.out.println("After PostConstruct After Properties Set Called");
     }
 
+    public void init(){
+        System.out.println("Teacher Init Method Calls");
+    }
+
     @PreDestroy
     public void destroying(){
         System.out.println("Destroy is Executing");
